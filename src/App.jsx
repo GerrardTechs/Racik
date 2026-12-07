@@ -6,7 +6,7 @@ import {
   fetchStorePricesFromSupabase,
   syncPricesToSupabase,
   sendPriceReportToSupabase,
-} from './services/priceService';
+} from './services/priceServices';
 import { buildPersonalizedWeeklyPlan } from './utils/recommendationEngine';
 import {
   Store, Users, Calendar, Utensils, ShieldCheck, Sparkles,
