@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --racik-canvas: #FAF6F1;
+    --racik-cream: #F4EBE1;
+    --racik-espresso: #2C2623;
+    --racik-tan: #C5AE96;
+    --racik-green: #1A7F4B;
+    --racik-terracotta: #B84A39;
+    --racik-border: #E6DDD3;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--racik-canvas);
+    color: var(--racik-espresso);
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.font-editorial {
+  font-family: 'Lora', Georgia, serif;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
